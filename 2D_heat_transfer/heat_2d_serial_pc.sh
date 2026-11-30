@@ -1,5 +1,5 @@
 #!/bin/bash
-# UAH Picocluster System
+# UAH Picocluster
 #
 # 1 Process Reference Serial Simulation
 # This script executes the n x n point 2d-heat transfer problem 

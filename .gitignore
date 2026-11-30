@@ -183,6 +183,10 @@ wells_class
 /2D_heat_transfer/heat_2d_serial
 /2D_heat_transfer/heat_2d_sync_MPI
 
+# output files for HW #9 benchmark GNU Plots
+heat_2d_MPI_OMP
+/2D_heat_transfer/MPI_OMP_run_*
+
 # all the other junk
 .*
 
