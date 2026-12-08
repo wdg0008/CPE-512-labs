@@ -1,17 +1,20 @@
 // 2-D temperature Example  -- Single-Threaded Program
 /*
-To compile on the Jetson Cluster
-   GNU Compiler
-      g++ heat_2d_serial.cpp -o heat_2d_serial -Ofast
+To compile on the Alabama Supercomputer's ASA-X System
 
-To execute on the Jetson Cluster 
+   Nvidia HPC Compiler
+      module load nvhpc
+      nvc++ heat_2d_serial.cpp -o heat_2d_serial
+
+To execute on the Alabama Supercomputer's ASA-X system 
    GNU Compiler
       run_script heat_2d_serial.sh
       where heat_2d_serial.sh is a script file that contains
          #!/bin/bash
-         ./heat_2d_serial 10 100 
-         # execute a 10 x 10 point 2d-heat transfer problem 
-         # for 10 iterations 
+         module load nvhpc
+         ./heat_2d_serial 12 100 >heat_2d_serial.txt
+         # execute a 12 x 12 point 2d-heat transfer problem 
+         # for 12 iterations 
 */
 
 #include <stdlib.h>
@@ -70,22 +73,21 @@ void init_temp(void) {
     }
 }
 void compute_temp() {
-
     for (int i=0;i<num_iterations;i++) {
         for (int j=1;j<=n;j++) {
-            for (int k=1;k<=n;k++) {
+            for (int k=1;k<=total_cols-2;k++) {
                 Temp_buf(j,k)=0.25*(Temp(j-1,k)+Temp(j+1,k)+
                         Temp(j,k-1)+Temp(j,k+1));
             }
         }
         for (int j=1;j<=n;j++) {
-            for (int k=1;k<=n;k++) { 
+            for (int k=1;k<=total_cols-2;k++) { 
                 Temp (j,k)=Temp_buf(j,k);
             }
         }
     }
-
 }
+
 // routine to display temperature values at each point including the 
 // boundary points
 void print_temp(void) {
@@ -97,7 +99,7 @@ void print_temp(void) {
         cout << endl << flush;
     }
 }
-// Routine that performs a simple 64 integer checksum
+// Routine that performs a simple 64-bit integer checksum
 // of the binary contents of the final Temp array
 // This is used to perform a quick comparison of the
 // results to insure that modifications to the original
@@ -187,7 +189,7 @@ int main (int argc, char *argv[]){
         else if (*argv[3]=='C') {
             cout << n << "," << TIMER_ELAPSED << endl;
         }
-        // print 64 bit checkSum
+        // suppress the output & only print the 64-bit checkSum
         else if (*argv[3]=='S') {
             cout << "64 bit Checksum = " << checksum() << endl;
         }
@@ -200,6 +202,6 @@ int main (int argc, char *argv[]){
         }
     }
 
-    delete temp;
-    delete temp_buf;
+    delete [] temp;
+    delete [] temp_buf;
 }

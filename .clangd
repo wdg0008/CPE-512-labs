@@ -1,18 +1,26 @@
 CompileFlags:
   # Remove unless using Visual Studio on Windows
-  Compiler: clang-cl
+  # Compiler: clang-cl
   Add:
     # flags for using MSMPI on Windows
-    - /Zc:preprocessor
-    - '/IC:/Program Files (x86)/Microsoft SDKs/MPI/Include'
+    # - /Zc:preprocessor
+    # - '/IC:/Program Files (x86)/Microsoft SDKs/MPI/Include'
+    # - "/std:c++20"
+    # - "/EHsc"
+
     # Flags for using mpi on ASAX
     # OpenMPI
     # module load openmpi
     # mpic++ -show
-    # - "-I/apps/x86-64/apps/openmpi_4.1.7_gcc12/include"
+    - "-I/apps/x86-64/apps/openmpi_4.1.7_gcc12/include"
+
     # MPICH C++ bindings (deprecated)
     # module load mpich
     # mpicxx -show
     # - "-I/apps/x86-64/apps/spack_1.0.1/spack/opt/spack/linux-zen3/mpich-4.3.0-lyg2hzoteyymijyuhddl5s5bplzx75af/include"
-    - "/std:c++20"
-    - "/EHsc"
+
+    # Flags for using OpenACC on ASAX
+    # module load nvhpc
+    # nvc++ -M -acc /home/uahclsf0079/2D_heat_transfer/heat_2d_acc.cpp 2>&1 | grep -F openacc.h
+    - "-I/apps/x86-64/apps/nvhpc_26.5/Linux_x86_64/26.5/compilers/include"
+

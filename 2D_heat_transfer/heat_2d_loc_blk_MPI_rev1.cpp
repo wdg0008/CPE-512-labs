@@ -17,7 +17,6 @@ To execute on the Picocluster System
          # for 100 iterations
 */
 
-#include <cmath>
 #include <stdlib.h>
 #include <iostream>
 #include <iomanip>

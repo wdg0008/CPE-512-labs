@@ -2,30 +2,47 @@
 
 include ../config/toolchains.mk
 
+# Needed to force make to load modules in the same shell on ASAX
 .ONESHELL:
 
+# NVIDIA HPC compiler has a different fast math option
+NVCPPFLAGS := $(CPPFLAGS) -O3 -fast
 CPPFLAGS += -O3 -ffast-math
 # add -march=native if you are brave and want optimizations
 
 .PHONY: all clean
 
-EXES := heat_2d_serial.out heat_2d_serial_c.out heat_2d_OMP.out \
-		heat_2d_loc_blk_MPI.out \
-		heat_2d_loc_blk_MPI_rev1.out heat_2d_loc_blk_MPI_rev2.out \
-		heat_2d_sync_MPI.out heat_2d_usr_buf_MPI.out \
-		heat_2d_non_blk_MPI.out heat_2d_snd_rcv_MPI.out \
-		heat_2d_MPI_OMP.out
+EXES := heat_2d_loc_blk_MPI_rev1.out \
+		heat_2d_loc_blk_MPI_rev2.out \
+		heat_2d_loc_blk_MPI.out      \
+		heat_2d_MPI_OMP.out          \
+		heat_2d_non_blk_MPI.out      \
+		heat_2d_OMP.out              \
+		heat_2d_serial_c.out         \
+		heat_2d_serial.out           \
+		heat_2d_snd_rcv_MPI.out      \
+		heat_2d_sync_MPI.out         \
+		heat_2d_usr_buf_MPI.out
 
 ifeq ($(ASAX),1)
-EXES += heat_2d_loc_blk_MPI2.out
+EXES += heat_2d_loc_blk_MPI2.out \
+		heat_2d_acc.out
 endif
 
 all: $(EXES)
 
 # cannot make this a pattern rule because of default C++ guess
 # %.out: %.cpp
+# cannot rename this because provided scripts depend on this exact name
 heat_2d_serial_c.out: heat_2d_serial.c
 	$(CC) $(CPPFLAGS) $(CFLAGS) $< -o $@
+
+# Special target using OpenACC that depends on NVIDIA HPC compiler
+heat_2d_acc.out: heat_2d_acc.cpp
+ifeq ($(ASAX),1)
+	module load nvhpc
+endif
+	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@ -acc -Minfo=accel -gpu=cc80,cc90
 
 # static rule to generate MPI revision targets
 REV_SOURCES := $(wildcard *MPI_rev[1-9].cpp)

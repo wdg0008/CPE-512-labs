@@ -319,8 +319,8 @@ int main( int argc, char *argv[])
    if (rank==0) cout << "Sum of numbers is " << setprecision(8) << sum << endl;
 
    // reclaim dynamiclly allocated memory
-   if (rank==0) delete numbers;
-   delete group;
+   if (rank==0) delete [] numbers;
+   delete [] group;
 
    // Terminate MPI Program -- perform necessary MPI housekeeping
    // clear out all buffers, remove handlers, etc.
