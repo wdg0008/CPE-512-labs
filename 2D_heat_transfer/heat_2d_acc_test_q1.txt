@@ -1,0 +1,25 @@
+uahclsf0079@asaxlogin1:2D_heat_transfer> make ASAX=1
+module load nvhpc
+nvc++ -D LINUX -D AMD64 -O3 -fast -Wall -Wpedantic -std=c++20 heat_2d_acc.cpp -o heat_2d_acc.out -acc -Minfo=accel -gpu=cc80,cc90
+NVC++-S-0155-Compiler failed to translate accelerator region (see -Minfo messages): Could not find allocated-variable index for symbol - temp (heat_2d_acc.cpp: 82)
+NVC++-S-0155-Compiler failed to translate accelerator region (see -Minfo messages): Could not find allocated-variable index for symbol - temp_buf (heat_2d_acc.cpp: 90)
+compute_temp():
+     82, Accelerator restriction: size of the GPU copy of temp_buf,temp is unknown
+         Generating implicit firstprivate(total_cols,n)
+         Generating NVIDIA GPU code
+         82, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
+         83, #pragma acc loop seq
+     82, Accelerator restriction: scalar variable live-out from loop: temp_buf->
+     83, Complex loop carried dependence of temp->,temp_buf-> prevents parallelization
+         Accelerator restriction: scalar variable live-out from loop: temp_buf->
+     90, Accelerator restriction: size of the GPU copy of temp_buf,temp is unknown
+         Generating implicit firstprivate(total_cols,n)
+         Generating NVIDIA GPU code
+         90, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
+         91, #pragma acc loop seq
+     90, Accelerator restriction: scalar variable live-out from loop: temp->
+     91, Complex loop carried dependence of temp_buf->,temp-> prevents parallelization
+         Accelerator restriction: scalar variable live-out from loop: temp->
+NVC++-F-0704-Compilation aborted due to previous errors. (heat_2d_acc.cpp)
+NVC++/x86-64 Linux 26.5-0: compilation aborted
+make: *** [makefile:43: heat_2d_acc.out] Error 2

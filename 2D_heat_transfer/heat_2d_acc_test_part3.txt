@@ -1,0 +1,525 @@
+
+CUDA Driver Version:           12080
+NVRM version:                  NVIDIA UNIX x86_64 Kernel Module  570.86.10  Thu Jan 16 03:56:22 UTC 2025
+
+Device Number:                 0
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 1
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 2
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 3
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 4
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 5
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 6
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 7
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 8
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 9
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 10
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 11
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 12
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+
+Device Number:                 13
+Device Name:                   NVIDIA A100 80GB PCIe MIG 1g.10gb
+Device Revision Number:        8.0
+Global Memory Size:            10200547328
+Number of Multiprocessors:     14
+Concurrent Copy and Execution: Yes
+Total Constant Memory:         65536
+Total Shared Memory per Block: 49152
+Registers per Block:           65536
+Warp Size:                     32
+Maximum Threads per Block:     1024
+Maximum Block Dimensions:      1024, 1024, 64
+Maximum Grid Dimensions:       2147483647 x 65535 x 65535
+Maximum Memory Pitch:          2147483647B
+Texture Alignment:             512B
+Clock Rate:                    1410 MHz
+Execution Timeout:             No
+Integrated Device:             No
+Can Map Host Memory:           Yes
+Compute Mode:                  default
+Concurrent Kernels:            Yes
+ECC Enabled:                   Yes
+Memory Clock Rate:             1512 MHz
+Memory Bus Width:              640 bits
+L2 Cache Size:                 5242880 bytes
+Max Threads Per SMP:           2048
+Async Engines:                 1
+Unified Addressing:            Yes
+Managed Memory:                Yes
+Concurrent Managed Memory:     Yes
+Preemption Supported:          Yes
+Cooperative Launch:            Yes
+Unified Memory:                No
+Memory Models Flags:           -gpu=mem:separate, -gpu=mem:managed
+Default Target:                cc80
+*****************************************
+Temperature Matrix Including Boundary Points
+20       20       20       20       100      100      100      100      100      20       20       20       20       20       
+20       23.2427  28.2299  38.8343  67.1376  76.6876  79.0924  76.7975  67.376   39.2448  28.8951  24.3209  21.8086  20       
+20       24.7464  30.8577  39.985   53.0552  60.5418  62.9169  60.7443  53.4921  40.727   32.036   26.5903  22.9214  20       
+20       24.9003  30.4903  37.2347  44.593   49.5666  51.3329  49.8333  45.1623  38.1867  31.961   27.1122  23.2971  20       
+20       24.3794  29.0102  33.9122  38.5891  41.8574  43.1036  42.1559  39.2207  34.9478  30.5682  26.6295  23.1762  20       
+20       23.6336  27.295   30.8879  34.0575  36.2735  37.145   36.5754  34.6886  31.9061  28.7854  25.7123  22.7965  20       
+20       22.8809  25.7062  28.3448  30.5817  32.1156  32.7505  32.3982  31.1681  29.2741  27.0369  24.678   22.327   20       
+20       22.2152  24.3466  26.2901  27.8842  28.9786  29.4339  29.2282  28.3966  27.0922  25.4705  23.6963  21.8553  20       
+20       21.6551  23.2351  24.6449  25.793   26.5656  26.9062  26.7739  26.2185  25.3017  24.142   22.8231  21.4287  20       
+20       21.1989  22.333   23.3415  24.1467  24.6972  24.9353  24.8619  24.4805  23.853   23.0283  22.0812  21.0563  20       
+20       20.825   21.6055  22.2905  22.8415  23.21    23.3801  23.331   23.0863  22.6618  22.1064  21.4512  20.7401  20       
+20       20.5159  21.001   21.429   21.7675  21.9996  22.1023  22.0789  21.9268  21.6702  21.3231  20.916   20.467   20       
+20       20.2474  20.4807  20.6844  20.8479  20.957   21.0086  20.9961  20.9265  20.8026  20.6384  20.4416  20.2259  20       
+20       20       20       20       20       20       20       20       20       20       20       20       20       20       
+Execution Time = 0.554382 Seconds
+64 bit Checksum = 3246514613967824806

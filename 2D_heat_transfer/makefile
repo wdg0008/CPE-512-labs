@@ -27,6 +27,7 @@ EXES := heat_2d_loc_blk_MPI_rev1.out \
 ifeq ($(ASAX),1)
 EXES += heat_2d_loc_blk_MPI2.out \
 		heat_2d_acc.out
+# DO NOT ADD heat_2d_acc_rev1.cpp, as it is supposed to fail compilation
 endif
 
 all: $(EXES)
