@@ -6,7 +6,9 @@ include ../config/toolchains.mk
 .ONESHELL:
 
 # NVIDIA HPC compiler has a different fast math option
-NVCPPFLAGS := $(CPPFLAGS) -O3 -fast
+NVCPPFLAGS := $(CPPFLAGS) -fast -acc -Minfo=accel -gpu=cc80,cc90
+
+# optimize for speed on code using regular compiler
 CPPFLAGS += -O3 -ffast-math
 # add -march=native if you are brave and want optimizations
 
@@ -26,6 +28,9 @@ EXES := heat_2d_loc_blk_MPI_rev1.out \
 
 ifeq ($(ASAX),1)
 EXES += heat_2d_loc_blk_MPI2.out \
+		heat_2d_acc_alloc.out    \
+		heat_2d_acc_rev2.out     \
+		heat_2d_acc_rev3.out     \
 		heat_2d_acc.out
 # DO NOT ADD heat_2d_acc_rev1.cpp, as it is supposed to fail compilation
 endif
@@ -43,7 +48,25 @@ heat_2d_acc.out: heat_2d_acc.cpp
 ifeq ($(ASAX),1)
 	module load nvhpc
 endif
-	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@ -acc -Minfo=accel -gpu=cc80,cc90
+	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@
+
+heat_2d_acc_alloc.out: heat_2d_acc_alloc.cpp
+ifeq ($(ASAX),1)
+	module load nvhpc
+endif
+	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@
+
+heat_2d_acc_rev2.out: heat_2d_acc_rev2.cpp
+ifeq ($(ASAX),1)
+	module load nvhpc
+endif
+	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@
+
+heat_2d_acc_rev3.out: heat_2d_acc_rev3.cpp
+ifeq ($(ASAX),1)
+	module load nvhpc
+endif
+	nvc++ $(NVCPPFLAGS) $(CXXFLAGS) $^ -o $@
 
 # static rule to generate MPI revision targets
 REV_SOURCES := $(wildcard *MPI_rev[1-9].cpp)

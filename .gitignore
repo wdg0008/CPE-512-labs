@@ -184,6 +184,9 @@ wells_class
 /2D_heat_transfer/heat_2d_sync_MPI
 /2D_heat_transfer/heat_2d_OMP
 
+# save test script for final OpenACC problem
+!/2D_heat_transfer/heat_2d_acc_test.sh
+
 # output files for HW #9 benchmark GNU Plots
 heat_2d_MPI_OMP
 /2D_heat_transfer/MPI_OMP_run_*
