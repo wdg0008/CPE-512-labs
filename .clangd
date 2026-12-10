@@ -8,16 +8,19 @@ CompileFlags:
     # - "/std:c++20"
     # - "/EHsc"
 
+    # Set C++ standard in clang (uncomment for C code)
+    - "-std=c++20"
+
     # Flags for using mpi on ASAX
     # OpenMPI
     # module load openmpi
     # mpic++ -show
-    - "-I/apps/x86-64/apps/openmpi_4.1.7_gcc12/include"
+    # - "-I/apps/x86-64/apps/openmpi_4.1.7_gcc12/include"
 
     # MPICH C++ bindings (deprecated)
     # module load mpich
     # mpicxx -show
-    # - "-I/apps/x86-64/apps/spack_1.0.1/spack/opt/spack/linux-zen3/mpich-4.3.0-lyg2hzoteyymijyuhddl5s5bplzx75af/include"
+    - "-I/apps/x86-64/apps/spack_1.0.1/spack/opt/spack/linux-zen3/mpich-4.3.0-lyg2hzoteyymijyuhddl5s5bplzx75af/include"
 
     # Flags for using OpenACC on ASAX
     # module load nvhpc
