@@ -1,11 +1,8 @@
 #!/bin/bash
 # ASC ASAX
-module load gcc
-make
-# First Run -- generate checksum
-./heat_2d_serial.out  17 50 S >  heat_2d_serial_1_check.txt
-# Second Run -- output results -- file grows large very quick
-#            -- for timing purposes should omit
-./heat_2d_serial.out  17 50   >  heat_2d_serial_1_result.txt
-# Third Run -- output run time only in gnuplot form
-./heat_2d_serial.out  17 50 G >  heat_2d_serial_1_tm.txt
+module load nvhpc
+make ASAX=1
+hostname > heat_2d_serial.txt 
+./heat_2d_serial 12 100 >> heat_2d_serial.txt
+# execute a 12 x 12 point 2d-heat transfer problem
+# for 12 iterations
