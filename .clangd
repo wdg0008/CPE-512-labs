@@ -8,8 +8,9 @@ CompileFlags:
     # - "/std:c++20"
     # - "/EHsc"
 
-    # Set C++ standard in clang (uncomment for C code)
-    - "-std=c++20"
+    # Set C or C++ standard in clang (can't simultaneously select both)
+    # - "-std=c++20"
+    # - "-std=c17"
 
     # Flags for using mpi on ASAX
     # OpenMPI
