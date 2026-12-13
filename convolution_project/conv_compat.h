@@ -1,3 +1,14 @@
+/*!
+ * \file conv_compat.h
+ * \author William D. Goins V ("Quin") (116991920+wdg0008@users.noreply.github.com)
+ * \brief Provides compatability macros for convolution project
+ * \version 0.1
+ * \date 2026-11-22
+ * 
+ * \copyright Copyright (c) 2026
+ * 
+ */
+
 #ifndef CONV_COMPAT_H
 #define CONV_COMPAT_H
 

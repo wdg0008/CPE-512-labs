@@ -1,3 +1,15 @@
+/*!
+ * \file ctimer_utils.h
+ * \author William D. Goins V ("Quin") (116991920+wdg0008@users.noreply.github.com)
+ * \brief Provides simple execution timing macros for C and C++ programs
+ * \remarks Drop-in replacement for the UNIX-dependent ones my professor used
+ * \version 0.1
+ * \date 2026-11-22
+ * 
+ * \copyright Copyright (c) 2026
+ * 
+ */
+
 #ifndef CTIMER_UTILS_H
 #define CTIMER_UTILS_H
 
