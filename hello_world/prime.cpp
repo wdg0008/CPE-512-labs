@@ -5,15 +5,15 @@ for each new prime number that is found then subsequent multiples of that
 prime number are struck out masked out for consideration as primes 
 */
 
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <math.h>
+#include <cstdio>
+#include <cstring>
+#include <cmath>
+#include <iostream>
+
+using namespace std;
 
 #define MX_NUMS  6000000 // maximum numbers to be considered 
 
-using namespace std;
-#include <iostream>
 int main( int argc, char *argv[])
 {
    char numbers[MX_NUMS];

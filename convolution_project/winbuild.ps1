@@ -13,7 +13,8 @@ $serialTargets = @(
 )
 
 $openMpTargets = @(
-    "conv_OMP"
+    "conv_OMP",
+    "conv_balanced_OMP"
 )
 
 foreach ($target in $serialTargets) {

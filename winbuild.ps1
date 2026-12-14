@@ -14,6 +14,7 @@ $BuildDirectories = @(
     'hello_world'
     'histogram'
     'tsp_example'
+    'bin'
 )
 
 if ($Target -eq 'clean') {

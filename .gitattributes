@@ -134,3 +134,6 @@
 *.exe   binary
 *.out   binary
 *.app   binary
+
+# MATLAB
+*.m     text diff=matlab

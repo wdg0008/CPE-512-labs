@@ -16,6 +16,7 @@ for size in "${sizes[@]}"; do
 done
 
 # threads=(1 2 5 10 16 24 31)
+# threads=(1 2 3 4 5 7 8 13 16 19 24 27 32)
 threads=(1 2 4 8 16 20)
 for thread_count in "${threads[@]}"; do
     for size in "${sizes[@]}"; do
