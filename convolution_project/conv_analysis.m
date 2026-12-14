@@ -11,7 +11,7 @@ cost_scalar = 1;
 
 %% Import 
 
-csvdata = readtable("conv_benchmark_guided.csv");
+csvdata = readtable("conv_benchmark_balanced_ASAX.csv");
 thread_count = csvdata{:,1};
 arrSize = csvdata{:,2};
 execution_time = csvdata{:,3};
@@ -47,22 +47,24 @@ for k = 2:Nth % skip serial case
     openmpCost(:,j) = cost_scalar * threads * openmpTimes(:,j);
 end
 
+logsizes = log2(sizeValues);
+
 %% Plot Execution Time
 
 figure;
-plot(sizeValues, serialTimes, 'DisplayName', 'Serial');
+plot(logsizes, serialTimes, 'DisplayName', 'Serial');
 hold on;
 
 for k = 1:(Nth-1)
     threads = threadValues(k+1);
     hold on;
-    plot(sizeValues, openmpTimes(:,k), ...
+    plot(logsizes, openmpTimes(:,k), ...
         'DisplayName', sprintf("%d cores", threads));
 end
 
 legend('Location', 'northwest');
 title("Execution Time for Discrete Convolution vs Array Size");
-xlabel("Array Size (elements)");
+xlabel("Array Size (2^n)");
 ylabel("Time (s)");
 grid on;
 hold off;
@@ -74,13 +76,13 @@ figure;
 for k = 1:(Nth-1)
     threads = threadValues(k+1);
     hold on;
-    plot(sizeValues, openmpSpeedup(:,k), ...
+    plot(logsizes, openmpSpeedup(:,k), ...
         'DisplayName', sprintf("%d cores", threads));
 end
 
 legend('Location', 'northwest');
 title("Speedup for OpenMP Discrete Convolution vs Array Size");
-xlabel("Array Size (elements)");
+xlabel("Array Size (2^n)");
 ylabel("Time (s)");
 grid on;
 hold off;
@@ -92,13 +94,13 @@ figure;
 for k = 1:(Nth-1)
     threads = threadValues(k+1);
     hold on;
-    plot(sizeValues, openmpEfficiency(:,k), ...
+    plot(logsizes, openmpEfficiency(:,k), ...
         'DisplayName', sprintf("%d cores", threads));
 end
 
 legend('Location', 'best');
 title("Efficiency for OpenMP Discrete Convolution vs Array Size");
-xlabel("Array Size (elements)");
+xlabel("Array Size (2^n)");
 ylabel("Time (s)");
 grid on;
 hold off;
@@ -107,18 +109,18 @@ hold off;
 
 figure;
 
-plot(sizeValues, serialTimes, 'DisplayName', "Serial");
+plot(logsizes, serialTimes, 'DisplayName', "Serial");
 
 for k = 1:(Nth-1)
     threads = threadValues(k+1);
     hold on;
-    plot(sizeValues, openmpCost(:,k), ...
+    plot(logsizes, openmpCost(:,k), ...
         'DisplayName', sprintf("%d cores", threads));
 end
 
 legend('Location', 'best');
 title("Cost for OpenMP Discrete Convolution vs Array Size");
-xlabel("Array Size (elements)");
+xlabel("Array Size (2^n)");
 ylabel("Cost (s)");
 grid on;
 hold off;
