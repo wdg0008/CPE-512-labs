@@ -41,10 +41,7 @@ std::optional<size_t> parse_length(const std::string_view text)
     return value;
 }
 
-template<typename T>
-concept primitive = std::is_arithmetic_v<T>;
-
-template<primitive T>
+template<typename T> requires std::is_arithmetic_v<T>
 int convolve(
     const T * RESTRICT x, const size_t xlen,
     const T * RESTRICT h, const size_t hlen,

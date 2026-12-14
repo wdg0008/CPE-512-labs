@@ -48,3 +48,7 @@ foreach ($target in $msmpiTargets) {
 Build-MSMPI -Source (Join-Path $PSScriptRoot "heat_2d_MPI_OMP.cpp") `
     -Output (Join-Path $PSScriptRoot "heat_2d_MPI_OMP.exe") `
     -ExtraFlags '/openmp'
+
+Build-C `
+    -Source (Join-Path $PSScriptRoot "heat_2d_serial.c") `
+    -Output (Join-Path $PSScriptRoot "heat_2d_serial.exe")

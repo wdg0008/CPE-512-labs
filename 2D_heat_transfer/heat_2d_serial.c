@@ -146,7 +146,7 @@ int main (int argc, char *argv[]){
     init_temp();
 
     // begin timer
-    TIMER_CLEAR;
+    // TIMER_CLEAR; // Visual Studio doesn't like this one
     TIMER_START;
 
     // compute new temps
